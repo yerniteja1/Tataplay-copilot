@@ -28,7 +28,7 @@ python -m pytest -q            # 20 passed, 2 xfailed (the two documented gate m
 ```
 
 * Embedding backend: default is an offline, deterministic hashed-TF-IDF embedder (no download). `EMBEDDING_BACKEND=onnx python support_copilot.py` uses Chroma's MiniLM ONNX model instead (one-time ~80 MB download; not available in the build environment, so **not used for any reported number**).
-* `generate_data.py` and `mock_llm.py` are unmodified. `llm_client.py` patches two bugs of `mock_llm.post` in memory (see Part D).
+* `generate_data.py` and `mock_llm.py` in this repo are reconstructions, not the files supplied in the brief, so the data, policy file names and mock behaviour differ from the reference run. `llm_client.py` patches two bugs of `mock_llm.post` in memory (see Part D).
 * Only `requests` is not exercised (live mode is optional and never called).
 
 ## Part A
